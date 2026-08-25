@@ -629,7 +629,7 @@ final class BedrockPing
 // TELEGRAM BOT
 // =====================================================
 
-const BOT_TOKEN = '8578808382:AAH57YDn-XxvLvqM1alpLQ8c-3AgwJD2D5Y';
+const BOT_TOKEN = 'YOUR_BOT_TOCKEN';
 
 function telegram(string $method, array $data = []): array
 {
